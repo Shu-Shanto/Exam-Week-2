@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background: #f1f5f9;
+    padding-top: 50px;
+}
+.container{
+    margin: 0 40PX;
+}
+.container h1{
+    padding-bottom: 30px;
+    text-align: center;
+}
+.container h2{
+    margin-bottom: 30px;
+    padding: 10px 10px;
+    background-color: #a6c5e4;
+}
+.container .devided{
+    color: #ffffff;
+}
+.container form{
+    margin-top: 50px;
+    padding: 20px;
+    display: flex;
+    align-items: end;
+    gap: 10px;
+}
+.container input{
+    width: 200px;
+    padding: 10px;
+    border: 1px solid #5a7b9c;
+}
+.container button[type="submit"]{
+    padding: 10px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    background-color: rgb(76, 76, 238);
+    border: 1px solid rgb(38, 38, 235);
+}
+.container button[type="submit"]:hover{
+    background-color: rgb(104, 104, 236);
+}
+.container .form-group{
+    margin-bottom: 20px;
+}
+.form-group label{
+    display: block;
+    margin-bottom: 6px;
+}
+table{
+    width: 100%;
+    text-align: center;
+    border: 1px solid #5a7b9c;
+    border-collapse: collapse;
+}
+table thead tr th,
+table tbody tr td{
+    padding: 15px 10px;
+    border: 1px solid #5a7b9c;
+}
+table thead tr th:first-child,
+table tbody tr td:first-child{
+    width: 120px;
+}
+button[class="edit-btn"],
+button[class="delete-btn"]{
+    margin-left: 8px;
+    border: 0px solid #5a7b9c;
+    background-color: transparent;
+    cursor: pointer;
+}
+button[class="edit-btn"]:hover{
+    color: blue;
+}
+button[class="delete-btn"]:hover{
+    color: red;
+}
